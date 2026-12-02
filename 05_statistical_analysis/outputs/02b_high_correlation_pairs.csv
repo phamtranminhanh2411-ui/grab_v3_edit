@@ -1,0 +1,17 @@
+﻿Var_1,Var_2,Correlation_r
+Economic pressure,ESG-S issue,0.795
+Algorithmic opacity,Rule verifiability gap,0.765
+Economic pressure,Perceived unfairness,0.613
+Fee/commission,Perceived unfairness,0.593
+Perceived unfairness,ESG-S issue,0.586
+Perceived unfairness,Platform distrust,0.529
+Perceived unfairness,Rule verifiability gap,0.499
+Fee/commission,Economic pressure,0.486
+ESG-S issue,ESG-G issue,0.475
+ESG-G issue,Rule verifiability gap,0.468
+Algorithmic opacity,Perceived unfairness,0.458
+Fee/commission,ESG-S issue,0.448
+Economic pressure,ESG-G issue,0.44
+Algorithmic opacity,ESG-G issue,0.436
+Platform distrust,Rule verifiability gap,0.431
+Perceived unfairness,ESG-G issue,0.4

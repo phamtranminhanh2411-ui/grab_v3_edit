@@ -1,0 +1,5 @@
+﻿Model,Purged_Train_N,Test_YouTube_N,LOSO_ROC_AUC,LOSO_PR_AUC,LOSO_Brier
+Logistic Regression,10993,315,0.727,0.518,0.2397
+ExtraTrees,10993,315,0.664,0.451,0.212
+DeepMTL (Original),10993,315,0.647,0.471,0.297
+Full SE-MTL (Tuned GRL),10993,315,0.634,0.48,0.2459

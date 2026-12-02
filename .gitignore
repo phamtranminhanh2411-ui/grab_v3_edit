@@ -1,0 +1,9 @@
+.venv/
+**/__pycache__/
+*.py[cod]
+*.xlsx
+*.docx
+*.pdf
+docs/draft_sec36_sec44_req9.md
+docs/group_handover_request.md
+04_modeling_and_ablation/outputs/oof_*

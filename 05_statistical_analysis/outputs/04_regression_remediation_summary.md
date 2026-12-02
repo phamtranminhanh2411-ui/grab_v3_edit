@@ -1,0 +1,16 @@
+# Regression Remediation Summary (Req 9 — Prototype on N = 11,308)
+
+## 1. Key Quantitative Improvements (Old Table XVIII vs. Firth Penalized Logistic)
+- **CI Stabilisation:** Replacing weakly regularised L2 logistic regression (C = 10) with Firth's Penalized Likelihood Logistic Regression (M2A/M2B) reduced 95% CI widths by 67–83% for sparse predictors:
+  - `Low net income`: 0.73–393.16 -> **3.67–75.11** (M2A) / **3.76–76.18** (M2B) [-81.8% width].
+  - `Contestability gap`: 2.35–114.74 -> **1.77–21.75** (M2A) / **1.71–21.41** (M2B) [-82.2% width].
+  - `Fee/commission`: 0.34–25.62 -> **0.98–9.32** (M2A) / **0.98–9.31** (M2B) [-67.0% width].
+  - `ESG-G issue`: 1.11 (0.44–2.95) -> **2.46 (1.18–5.12)** (M2A) / **2.73 (1.39–5.34)** (M2B).
+- **Model Selection:** Firth Penalized Logistic (M2A/M2B) outperformed Random-Intercept Mixed-Effects Logistic Regression (M3A/M3B) in estimation precision because 5 of 9 source clusters contain zero positives, inflating random-intercept variance in GLMM.
+
+## 2. Mechanism Behind Paradoxical Sign Reversals
+- **Step 1 (Within-source saturation / Simpson's paradox):** Marginally (M1A), `Economic pressure` (OR = 17.87, 95% CI 9.24–34.53) and `Algorithmic opacity` (OR = 3.80, 95% CI 2.65–5.47) are strongly positively associated with app-off coding. Conditioning solely on `SOURCE_PLATFORM` (M1B) shifts both point estimates below 1 with intervals spanning unity (0.35 [0.09–1.30] and 0.82 [0.51–1.31]), indicating that broad economic pressure is a ubiquitous background condition within active video/post channels rather than a within-channel discriminator.
+- **Step 2 (Multivariable suppression):** Entering specific grievance and governance indicators (`Low net income`, `Fee/commission`, `Contestability gap`, `ESG-G issue`) alongside broad background indicators absorbs the positive conditional log-odds, pulling residual conditional estimates for `Economic pressure` and `Algorithmic opacity` further below 1.
+
+## 3. Draft Non-Causal Academic Wording (For Revised Section 4.4)
+> "To address quasi-complete separation across zero-event sources and pairwise collinearity among coded grievances, Table XVIII reports unadjusted, source-adjusted single-factor, and multivariable Firth penalised logistic specifications alongside a random-intercept mixed-effects robustness check. Penalised estimation substantially narrowed rare-factor uncertainty intervals (e.g., reducing the 95% CI upper bound for low net income from 393.16 to 75.11 and for contestability gaps from 114.74 to 21.75). Across adjusted specifications, conditional log-odds associations were consistently positive for low net income, contestability gaps, fee/commission grievances, and governance-related (ESG-G) issues. By contrast, although economic pressure and algorithmic opacity exhibited strong positive marginal associations (unadjusted OR = 17.87 and 3.80, respectively), their conditional odds ratios fell below one once source platform and co-occurring specific grievances were held constant. These sign shifts reflect within-source saturation and multivariable suppression among correlated content codes rather than protective effects; all estimates represent conditional associations within the observed discourse corpus and do not support causal inference."    

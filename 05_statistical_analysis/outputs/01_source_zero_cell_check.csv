@@ -1,0 +1,10 @@
+﻿SOURCE_PLATFORM,total_records,app_off_positive,app_off_rate_pct,zero_cell_flag
+YouTube_Videos,315,95,30.16,False
+Facebook_Posts,48,44,91.67,False
+Facebook_Comments,877,4,0.46,False
+AppStore,537,1,0.19,False
+YouTube_Comments,5706,0,0.0,True
+CHPlay,2320,0,0.0,True
+Grab_Official,1179,0,0.0,True
+Web_Online,242,0,0.0,True
+Government,84,0,0.0,True

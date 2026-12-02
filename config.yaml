@@ -1,0 +1,19 @@
+# Các tham số cố định của dự án; điền giá trị đã được thống nhất trước khi chạy.
+project:
+  name: "Grab_v3_Platform_Labour_Analysis"
+  random_state: 2026
+
+paths:
+  raw_data: "01_data_protocol/grab_raw_11308.csv"
+  clean_data: "01_data_protocol/grab_clean.csv"
+  vif_output: "05_statistical_analysis/outputs/"
+
+validation:
+  n_splits: 5
+  group_col: "EVENT_GROUP_ID"
+  source_col: "SOURCE_CATEGORY"
+  target_col: "y_app"
+
+regression:
+  vif_threshold: 5.0
+  alpha: 0.05

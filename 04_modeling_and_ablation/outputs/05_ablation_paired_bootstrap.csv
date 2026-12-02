@@ -1,0 +1,5 @@
+﻿Comparison,Comparator_ID,Delta_PR_AUC,Delta_PR_AUC_95CI,Bootstrap_p_value,Delta_Brier_Full_minus_Base,Delta_Brier_95CI
+Full SE-MTL vs. DeepMTL (Original Baseline),V1_DeepMTL_Original,-0.0421,"[-0.0947, 0.0151]",0.166,-0.00105,"[-0.00206, 0.00004]"
+Full SE-MTL vs. SE-MTL (w/o Source-Aware GRL),V2_SE_MTL_wo_GRL,-0.0501,"[-0.1125, 0.0058]",0.09,0.00199,"[0.00136, 0.00265]"
+Full SE-MTL vs. SE-MTL (w/o 4-Tier Evidence Head),V3_SE_MTL_wo_EvidenceHead,-0.0105,"[-0.0594, 0.0436]",0.694,-0.00177,"[-0.00266, -0.00083]"
+Full SE-MTL vs. SE-MTL (w/o Uncertainty Weighting),V4_SE_MTL_wo_Uncertainty,-0.0287,"[-0.0785, 0.0239]",0.246,0.00096,"[0.00042, 0.00147]"

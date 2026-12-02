@@ -1,0 +1,12 @@
+﻿Variable,Prevalence_pct,VIF,Severity
+Economic pressure,45.02,3.128,Acceptable (<5)
+ESG-S issue,49.1,2.995,Acceptable (<5)
+Rule verifiability gap,11.88,2.827,Acceptable (<5)
+Algorithmic opacity,10.07,2.523,Acceptable (<5)
+Perceived unfairness,33.92,2.504,Acceptable (<5)
+Fee/commission,16.23,1.787,Acceptable (<5)
+ESG-G issue,34.69,1.661,Acceptable (<5)
+Platform distrust,14.08,1.577,Acceptable (<5)
+Low net income,3.55,1.181,Acceptable (<5)
+Autonomy restriction,4.4,1.163,Acceptable (<5)
+Contestability gap,1.86,1.134,Acceptable (<5)

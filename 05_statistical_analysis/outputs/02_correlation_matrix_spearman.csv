@@ -1,0 +1,12 @@
+﻿,Fee/commission,Low net income,Economic pressure,Algorithmic opacity,Perceived unfairness,Platform distrust,Autonomy restriction,ESG-S issue,ESG-G issue,Rule verifiability gap,Contestability gap
+Fee/commission,1.0,-0.084,0.486,0.384,0.593,0.371,0.022,0.448,0.292,0.393,0.018
+Low net income,-0.084,1.0,0.212,-0.05,0.116,0.181,-0.032,0.195,0.08,-0.051,-0.019
+Economic pressure,0.486,0.212,1.0,0.322,0.613,0.311,-0.005,0.795,0.44,0.338,0.078
+Algorithmic opacity,0.384,-0.05,0.322,1.0,0.458,0.336,0.157,0.318,0.436,0.765,0.204
+Perceived unfairness,0.593,0.116,0.613,0.458,1.0,0.529,0.085,0.586,0.4,0.499,0.163
+Platform distrust,0.371,0.181,0.311,0.336,0.529,1.0,0.141,0.313,0.336,0.431,0.199
+Autonomy restriction,0.022,-0.032,-0.005,0.157,0.085,0.141,1.0,0.002,0.282,0.2,0.216
+ESG-S issue,0.448,0.195,0.795,0.318,0.586,0.313,0.002,1.0,0.475,0.332,0.101
+ESG-G issue,0.292,0.08,0.44,0.436,0.4,0.336,0.282,0.475,1.0,0.468,0.187
+Rule verifiability gap,0.393,-0.051,0.338,0.765,0.499,0.431,0.2,0.332,0.468,1.0,0.245
+Contestability gap,0.018,-0.019,0.078,0.204,0.163,0.199,0.216,0.101,0.187,0.245,1.0
